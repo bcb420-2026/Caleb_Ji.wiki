@@ -9,5 +9,4 @@ Email: caleb.ji@mail.utoronto.ca
 
 
 
-{{CC-BY}}
 
