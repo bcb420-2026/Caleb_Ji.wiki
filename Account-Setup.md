@@ -1,11 +1,11 @@
 # Overview
-[ ] submit issue in the [Student Wiki repo - issuesLinks to an external site.](https://github.com/bcb420-2026/Student-Wiki/issues) with your github name
-[ ] Set up your Student Wiki Page in the repo that you get added to.
-[ ] Start your course journal on your repo wiki.
-[ ] Add links to your wiki and repo to the main [Student Wiki pageLinks to an external site.](https://github.com/bcb420-2026/Student-Wiki/wiki)
+- [ ] submit issue in the [Student Wiki repo - issuesLinks to an external site.](https://github.com/bcb420-2026/Student-Wiki/issues) with your github name
+- [ ] Set up your Student Wiki Page in the repo that you get added to.
+ -[ ] Start your course journal on your repo wiki.
+ -[ ] Add links to your wiki and repo to the main [Student Wiki pageLinks to an external site.](https://github.com/bcb420-2026/Student-Wiki/wiki)
 download and install [dockerLinks to an external site.](https://www.docker.com/products/docker-desktop)
-[ ] create a new image and container from the bcb420 Dockerfile - see - https://hub.docker.com/repository/docker/risserlin/bcb420-base-image
-[ ] Document your progress as a new entry in your journal
+- [ ] create a new image and container from the bcb420 Dockerfile - see - https://hub.docker.com/repository/docker/risserlin/bcb420-base-image
+- [ ] Document your progress as a new entry in your journal
 
 Setting up journal and Docker.
 
