@@ -6,7 +6,7 @@ As of taking this course, I am a fourth year student taking a specialist in Bioi
 Email: caleb.ji@mail.utoronto.ca
 
 # Journal
-
+1. [Account set up](https://github.com/bcb420-2026/Caleb_Ji/wiki/Account-Setup)
 
 
 
