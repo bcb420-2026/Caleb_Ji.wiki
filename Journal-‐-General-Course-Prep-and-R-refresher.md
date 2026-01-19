@@ -1,5 +1,5 @@
 # Overview
-- [ ] Basic Course prep
+- [x] Basic Course prep
 - [ ] R basics
 - [ ] Bioinformatics basics
 
@@ -32,6 +32,35 @@ Actual Duration:
 ### Chapter 7
 - Scalars are 'atomic' values -- also just vectors of length 1
 - use `typeof()`, `class()`, and `mode()` to find more about R variables and functions.
+- R vectors are 1 indexed
+- use `:` to generate ranges, use `seq()` to generate sequences
+- negative number indexing excludes those values
+- Use boolean vectors to subset (filter)
+- if subset length is smaller than total length, it will repeat until total length achieved
+- named vectors can be indexed by name
+- You can add elements to a vector, even skipping indices! (R will fill with NA)
+- Many operations are vectorized (don't need for loops)
+- Some bugs may come from functions that can take in vectors or scalars (different functionality for both)
+- `dim()` can change the dimension of a vector into a matrix
+- also can use `rbind()`, `cbind()`, `matrix()` or `array()` to do this.
+- 2 dim: [row, column]
+- 3 dim: [row, column, z]
+### Chapter 8
+- `stringsAsFactors = FALSE` is important for read table, R would turn all strings into factors
+### Chapter 9
+- `list` can have many different data types and have non-atomic elements like objects and functions
+### Chapter 10
+- `order()` orders row indices by a specific column
+- `grep()` selects the rows that matches a regex string
+### Chapter 11
+- `is.` something to check for stuff
+- `&` and `|` for `and` and `or` and is vectorized
+- `&&` and `||` is scalarized
+- `ifelse()` is a compact if else statement and can be vectorized!
+- `table()` function tabulates outcomes
+- `seq_along` is better for looping over sequence vector because `0` would not run the loop.
+### Chapter 12
+- name your parameters in the functions
 
 
 
