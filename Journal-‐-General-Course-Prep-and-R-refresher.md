@@ -61,7 +61,8 @@ Actual Duration:
 - `seq_along` is better for looping over sequence vector because `0` would not run the loop.
 ### Chapter 12
 - name your parameters in the functions
-
+### Chapter 14
+- `plot()`, `barplot()`, `hist()`, `boxplot()` are all great ways to plot data
 
 
 # Conclusion
