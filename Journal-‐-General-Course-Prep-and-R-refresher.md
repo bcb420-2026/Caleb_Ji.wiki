@@ -1,12 +1,12 @@
 # Overview
 - [x] Basic Course prep
-- [ ] R basics
-- [ ] Bioinformatics basics
+- [x] R basics
+- [x] Bioinformatics basics
 
 # Duration
-Expected Duration: 4 hours 
+Expected Duration: 4 hours \
 
-Actual Duration:
+Actual Duration: 5 hours
 
 
 # Notes
@@ -65,6 +65,7 @@ Actual Duration:
 - `plot()`, `barplot()`, `hist()`, `boxplot()` are all great ways to plot data
 
 
-# Conclusion
+# Conclusion and Next Steps
 
-# Next Steps
+- Make sure to follow R coding guidelines. 
+- Use this new information to work on course assignment on RNA data processing.
