@@ -6,7 +6,7 @@
 - [x] Enter your notes in your journal.
 
 # Duration
-expected: 2 hours
+expected: 2 hours \
 actual: 3 hours
 
 # Notes
