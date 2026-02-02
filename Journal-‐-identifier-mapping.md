@@ -1,8 +1,8 @@
 # Overview
 
-- [ ] Add the folder to the repository
-- [ ] Read through the bookdown
-- [ ] Complete exercises
+- [x] Add the folder to the repository
+- [x] Read through the bookdown
+- [x] Complete exercises
 
 # Duration
 Expected: 2\
