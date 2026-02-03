@@ -5,7 +5,7 @@ methods from the perspective of their assumptions"
 
 # Duration
 Expected: 30 min \
-Actual: 
+Actual: 25 min
 
 # Notes
 - Many RNA-seq normalization methods, and choosing the wrong one can cause issues in downstream results and create wrong results.
