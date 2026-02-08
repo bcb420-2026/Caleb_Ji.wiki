@@ -15,5 +15,18 @@ Actual:
 - My first dataset did not have a publication associated with it oops!
 - Now making sure the GEO accessions I find have publications associated with them.
 - Trying a new one for breast cancer -- hopefully its good.
+- The breast cancer one did not have the data to download. Third time's the charm with brain cancer. 
+- One weird thing that happened was that the downloaded file was labeled `.tsv.gz` bit it was not a `.gz` file, as the readr could not read it. Once I changed it to `.tsv` and readr did not auto decompress, it worked. 
 
+# Cleaning data
+- Choosing to use the `edgeR` package and represent my data in a DGE list (hopefully this works well.)
+- Some issues with passing dataframes into the strip ensembl version functions, the issue being that even `DGE[["genes"]]` is a dataframe still.
+
+- I will remove all genes with no hgnc mapping
+
+- Only one gene ensembl id is mapped two two HGNC gene symbols: `ENSG00000230417`. 
+- They are both LINC: `LINC00595`, `LINC00856`. These are different names for the same thing. In [https://www.genecards.org/cgi-bin/carddisp.pl?gene=LINC00856](genecards), `LINC00856` has `LINC00595` as its alias, but the opposite is not true. Therefore I am choosing `LINC00595` to represent them both
+
+- I will combine all genes that map to the same hgnc symbol.
+- There are also 
 
