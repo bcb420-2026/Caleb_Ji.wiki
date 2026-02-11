@@ -9,6 +9,9 @@
 Expected: 6 hours \
 Actual: 8 hours
 
+
+[https://bcb420-2026.github.io/Caleb_Ji/A1_Caleb.html](Assignment page)
+
 # Dataset selection
 - There's a lot of datasets on GEO. Filtering to 2024 so that my results do not get clogged with 2026 results that I can't access on the R sql database
 - Searching for tumor related series on GEO, making sure the goal is clear (simple control and test samples) as well as having a manageable amount of samples. Making sure I understand the premise is important.
