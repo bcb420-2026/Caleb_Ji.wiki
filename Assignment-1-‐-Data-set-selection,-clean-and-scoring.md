@@ -18,6 +18,10 @@ Actual:
 - The breast cancer one did not have the data to download. Third time's the charm with brain cancer. 
 - One weird thing that happened was that the downloaded file was labeled `.tsv.gz` bit it was not a `.gz` file, as the readr could not read it. Once I changed it to `.tsv` and readr did not auto decompress, it worked. 
 
+Final dataset:
+[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE253362](GSE253362)
+[https://pubmed.ncbi.nlm.nih.gov/39901019/](Paper)
+
 # Cleaning data
 - Choosing to use the `edgeR` package and represent my data in a DGE list (hopefully this works well.)
 - Some issues with passing dataframes into the strip ensembl version functions, the issue being that even `DGE[["genes"]]` is a dataframe still.
