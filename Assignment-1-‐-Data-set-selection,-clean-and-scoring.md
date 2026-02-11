@@ -10,7 +10,7 @@ Expected: 6 hours \
 Actual: 8 hours
 
 
-[https://bcb420-2026.github.io/Caleb_Ji/A1_Caleb.html](Assignment page)
+[Assignment page](https://bcb420-2026.github.io/Caleb_Ji/A1_Caleb.html)
 
 
 # Dataset selection
@@ -23,10 +23,10 @@ Actual: 8 hours
 - One weird thing that happened was that the downloaded file was labeled `.tsv.gz` bit it was not a `.gz` file, as the readr could not read it. Once I changed it to `.tsv` and readr did not auto decompress, it worked. 
 
 Final dataset:
-[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE253362](GSE253362)
+[GSE253362](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE253362)
 
 
-[https://pubmed.ncbi.nlm.nih.gov/39901019/](Paper)
+[Paper](https://pubmed.ncbi.nlm.nih.gov/39901019/)
 
 # Cleaning data
 - Choosing to use the `edgeR` package and represent my data in a DGE list (hopefully this works well.)
@@ -35,7 +35,7 @@ Final dataset:
 - I will remove all genes with no hgnc mapping
 
 - Only one gene ensembl id is mapped two two HGNC gene symbols: `ENSG00000230417`. 
-- They are both LINC: `LINC00595`, `LINC00856`. These are different names for the same thing. In [https://www.genecards.org/cgi-bin/carddisp.pl?gene=LINC00856](genecards), `LINC00856` has `LINC00595` as its alias, but the opposite is not true. Therefore I am choosing `LINC00595` to represent them both
+- They are both LINC: `LINC00595`, `LINC00856`. These are different names for the same thing. In [genecards](https://www.genecards.org/cgi-bin/carddisp.pl?gene=LINC00856), `LINC00856` has `LINC00595` as its alias, but the opposite is not true. Therefore I am choosing `LINC00595` to represent them both
 
 - I will combine all genes that map to the same hgnc symbol by adding up their counts. This is because they should not be counted independently.
 
