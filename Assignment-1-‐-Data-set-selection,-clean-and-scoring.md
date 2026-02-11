@@ -7,7 +7,7 @@
 
 # Duration
 Expected: 6 hours \
-Actual: 
+Actual: 8 hours
 
 # Dataset selection
 - There's a lot of datasets on GEO. Filtering to 2024 so that my results do not get clogged with 2026 results that I can't access on the R sql database
@@ -20,6 +20,8 @@ Actual:
 
 Final dataset:
 [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE253362](GSE253362)
+
+
 [https://pubmed.ncbi.nlm.nih.gov/39901019/](Paper)
 
 # Cleaning data
