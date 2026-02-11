@@ -2,8 +2,8 @@
 - [x] Select a dataset
 - [x] Clean data
 - [x] Normalize data
-- [ ] Differential Gene expression
-- [ ] Interpret results
+- [x] Differential Gene expression
+- [x] Interpret results
 
 # Duration
 Expected: 6 hours \
@@ -35,5 +35,20 @@ Actual:
 
 # Differential expression
 - I decided to keep going with edgeR, and use the QLF test
+- There were a lot of differentially expressed genes, many being oncogenes and tumor suppressors.
+- I decided to ensure that they have a log fold change of at least 1, or -1, to be significant
+- Tried just labeling the top genes w.r.t the FDR, but missing a lot of genes with high fold change but lower FDR.
+- Changed the y-axis of the volcano plot from p-value to FDR to make the significance line more accurate.
+
+
+- Not sure if it is possible to have a figure title on a heatmap...
+- Many oncogenes and tumor suppressors as the top differentially expressed genes!
+
+
+# Conclusion and next steps
+
+A smooth and repeatable process to find differential expression was created. 
+Continuing with gene set analysis would provide more insight into the results.
+
 
 
