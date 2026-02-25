@@ -1,11 +1,11 @@
 # Overview
 
-- [ ] Obtain gene rank files
-- [ ] Run GSEA and answer questions
+- [x] Obtain gene rank files
+- [x] Run GSEA and answer questions
 
 # Duration
 Expected: 30 min\
-Actual: 
+Actual: 20 min
 
 # Notes
 
