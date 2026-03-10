@@ -28,7 +28,11 @@ Actual:
 
 
 # Non-thresholded gene set analysis
+- Using GSEA. 
+- Tried fgsea to make it faster and easier to run with modifications, as it is scriptable
+- Does not conform to GSEA output file to be added to cytoscape...
 - 
+
 
 
 
