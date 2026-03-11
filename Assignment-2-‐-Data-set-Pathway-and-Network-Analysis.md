@@ -10,7 +10,7 @@
 Expected: 10 hours\
 Actual: 12 hours
 
-[https://bcb420-2026.github.io/Caleb_Ji/A2_Caleb.html Rendered page link]
+[Rendered page link](https://bcb420-2026.github.io/Caleb_Ji/A2_Caleb.html)
 
 # Thresholded gene set analysis
 - Note: compiling R notebook as child in other notebook works, but I need to put quotes around the file name. 
