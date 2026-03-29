@@ -13,7 +13,7 @@ Email: caleb.ji@mail.utoronto.ca
 5. [Identifier mapping](https://github.com/bcb420-2026/Caleb_Ji/wiki/Journal-%E2%80%90-identifier-mapping)
 6. [Normalization](https://github.com/bcb420-2026/Caleb_Ji/wiki/Journal-%E2%80%90-Normalization)
 7. [Differential Expression](https://github.com/bcb420-2026/Caleb_Ji/wiki/Journal-%E2%80%90-Differential-Expression)
-8. [Annotation Sources(https://github.com/bcb420-2026/Caleb_Ji/wiki/Journal-%E2%80%90-Annotation-sources)
+8. [Annotation Sources](https://github.com/bcb420-2026/Caleb_Ji/wiki/Journal-%E2%80%90-Annotation-sources)
 9. [G:profiler](https://github.com/bcb420-2026/Caleb_Ji/wiki/Journal-%E2%80%90-G:Profiler)
 10. [GSEA](https://github.com/bcb420-2026/Caleb_Ji/wiki/Journal-%E2%80%90-GSEA)
 
