@@ -25,4 +25,5 @@ Email: caleb.ji@mail.utoronto.ca
 # Assignment
 1. [Assignment 1](https://github.com/bcb420-2026/Caleb_Ji/wiki/Assignment-1-%E2%80%90-Data-set-selection,-clean-and-scoring)
 2. [Assignment 2](https://github.com/bcb420-2026/Caleb_Ji/wiki/Assignment-2-%E2%80%90-Data-set-Pathway-and-Network-Analysis)
+3. [Assignment 3](https://github.com/bcb420-2026/Caleb_Ji/wiki/Assignment-3-%E2%80%90-Presentation-of-Pathway-and-Network-Analysis-Results)
 
