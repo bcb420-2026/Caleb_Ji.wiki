@@ -4,11 +4,11 @@
 - [x] Introduction 
 - [x] Methodology
 - [x] Results
-- [ ] Interpretation
+- [x] Interpretation
 
 # Duration
-Expected: 10 \
-Actual: 
+Expected: 5 hours\
+Actual: 6 hours
 
 # Notes
 - One thing that is hard is knowing how much I should add into the slides, there is a lot of information, especially for the introduction and background information. I only have 6 minutes!
@@ -21,3 +21,4 @@ Actual:
 
 
 # Conclusions and next steps
+- Take the tools and methods I have learned in this class to apply to future research on RNA data and gene set enrichment
